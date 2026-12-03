@@ -144,7 +144,7 @@ class Author < ApplicationRecord
   encrypts :email, deterministic: true
 end
 
-# emailカラムへのクエリは、暗号化が非決定論的な場合にのみ可能
+# emailカラムへのクエリは、暗号化が決定論的な場合にのみ可能
 Author.find_by_email("tolkien@email.com")
 ```
 
